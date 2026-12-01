@@ -66,7 +66,7 @@ Users will be able to access Kemet through its website.
 
 📸 Instagram: https://www.instagram.com/kem.oraa/?hl=en
 
-🌐 https://kemora--2eiax0xu.preview.emergentagent.com/?utm_source=share
+🌐 website:  https://kemora--2eiax0xu.preview.emergentagent.com/?utm_source=share
 
 ## 🎯vision 
  Making Egyptian businesses globally accessible and bringing Egypt closer to the world
