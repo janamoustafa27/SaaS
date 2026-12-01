@@ -44,14 +44,15 @@ Users will be able to access Kemet through its website.
   - social media pages creation & managment
    - page optimization
    -  branding assets
-   -  visual designs 
+   -  visual designs
+   -   Ads campaign planing
 
 **Mahmoud kilany-marketing analysist**
-   - Ads campaign planing
   - competitor analysis
   - data collection
   - visual designs
-  - content calendar 
+  - content calendar
+  - market research 
 
 **Bushra Hazem-content creator**
    - content creation 
@@ -69,3 +70,26 @@ Users will be able to access Kemet through its website.
 📸 Instagram: https://www.instagram.com/kem.oraa/?hl=en
 ## 🎯vision 
  Making Egyptian businesses globally accessible and bringing Egypt closer to the world
+
+ ## Work Plan
+
+- Market Research: Research the target market, understand customer needs, and identify the target audience.
+- Competitor Analysis: Analyze competitors, their marketing strategies, content, strengths, and weaknesses.
+-  Brand Positioning: Define the brand identity, value proposition, positioning, and key messaging.
+- Social Media Setup: Create and optimize social media pages, including profile information, bio, and visual identity.
+- Content Strategy: Define content pillars, content formats, tone of voice, and communication strategy.
+- Content Creation: Design social media posts, write captions, and create engaging visual content.
+- Content Calendar: Develop a content calendar to organize publishing frequency, content topics, and posting schedule.
+- Campaign Launch: Launch the marketing campaign and publish content according to the planned schedule.
+- Performance Monitoring: Monitor reach, followers growth, profile visits, and engagement to evaluate campaign performance.
+- Optimization: Analyze performance insights and adjust content strategy to improve results.
+
+## KPIs
+- Brand Awareness
+- Reach
+- Followers Growth
+- Profile Visits
+
+## Instructor 
+ **Momen Elbadri** 
+
