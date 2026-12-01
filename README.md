@@ -21,9 +21,6 @@ Many Egyptian hotels, local businesses, and service providers struggle to reach 
 - Egyptian product sellers and manufacturers.
 - International tourists and customers interested in Egyptian products and services.
   
-## Technologies Used
-The technologies will be selected according to the platform's development requirements. This section will include the programming languages, frameworks, website development tools, and other technologies used to build and manage the Kemet platform.
-
 ## How to Use
 Users will be able to access Kemet through its website.
 - Businesses can register and showcase their products or services.
